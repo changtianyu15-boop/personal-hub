@@ -125,6 +125,11 @@ h1 {
   font-size: 1.3rem;
 }
 
+.en-sub {
+  font-size: 1.05rem;
+  opacity: 0.85;
+}
+
 .hero-actions {
   margin-top: 1.5rem;
   display: flex;
@@ -247,6 +252,11 @@ h2 {
 .project .meta {
   color: var(--blue);
   margin-top: -0.2rem;
+  font-weight: 700;
+}
+
+.project p {
+  margin: 0.55rem 0 0.35rem;
 }
 
 ul {
@@ -280,6 +290,7 @@ ul {
   color: var(--text);
   text-align: center;
   padding: 1rem 0;
+  font-size: 1rem;
 }
 
 @keyframes bob {
